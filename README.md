@@ -8,7 +8,7 @@
   <a href="https://portfolio-zeta-topaz-63.vercel.app/cv.pdf"><img src="assets/btn-cv.svg" height="38" alt="CV"></a>
 </p>
 
-Étudiant en data et IA à Epitech Mulhouse. J'entraîne des modèles, je mesure ce qu'ils valent vraiment, puis je les branche sur une API ou un dashboard.
+Étudiant à Epitech Mulhouse, spécialisé en data et IA. Mes projets portent sur la recommandation, l'apprentissage par renforcement, la vision par ordinateur et les LLM. Je recherche un stage dans ce domaine.
 
 <p align="center">
   <img src="assets/dock.svg" width="100%" alt="Python, PyTorch, scikit-learn, pandas, Jupyter, FastAPI, PostgreSQL, Docker, n8n, TypeScript, React, Next.js">
