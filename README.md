@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/chrisrny/StartTrek"><img src="assets/starttrek.svg" width="415" alt="Start Trek : deux agents apprennent à poser un module lunaire, 97 % d'atterrissages réussis"></a>
   <a href="https://github.com/chrisrny/CVRIE"><img src="assets/cvrie.svg" width="415" alt="CVRIE : reconnaître 7 diagnostics sur des images de peau, 0,64 de rappel sur les mélanomes"></a>
-  <a href="https://portfolio-zeta-topaz-63.vercel.app/#projects"><img src="assets/flowshopper.svg" width="415" alt="Flowshopper : recommander des produits dans une épicerie en ligne, +31 % de précision sur des nouveaux clients simulés"></a>
+  <a href="https://github.com/chrisrny/Flowshopper"><img src="assets/flowshopper.svg" width="415" alt="Flowshopper : recommander des produits dans une épicerie en ligne, +31 % de précision sur des nouveaux clients simulés"></a>
   <a href="https://github.com/chrisrny/Codename"><img src="assets/codename.svg" width="415" alt="Codename : un LLM local qui garde un secret, 5 familles d'attaques testées"></a>
   <a href="https://github.com/chrisrny/Persona"><img src="assets/persona.svg" width="415" alt="Persona : une newsletter réglée en parlant à un chatbot, avec un LLM local"></a>
   <a href="https://github.com/chrisrny/Codewash"><img src="assets/codewash.svg" width="415" alt="CodeWash : reprendre un jeu React livré sans aucun test, de 0 à 88 % de lignes couvertes"></a>
